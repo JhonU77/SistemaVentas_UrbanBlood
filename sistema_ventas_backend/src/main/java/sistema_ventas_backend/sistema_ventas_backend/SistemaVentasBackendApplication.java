@@ -1,13 +1,13 @@
-package com.example.sistema;
+package sistema_ventas_backend.sistema_ventas_backend;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SistemaApplication {
+public class SistemaVentasBackendApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(SistemaApplication.class, args);
+		SpringApplication.run(SistemaVentasBackendApplication.class, args);
 	}
 
 }

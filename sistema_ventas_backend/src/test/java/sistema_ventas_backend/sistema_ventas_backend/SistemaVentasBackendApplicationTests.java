@@ -1,10 +1,10 @@
-package com.example.sistema;
+package sistema_ventas_backend.sistema_ventas_backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SistemaApplicationTests {
+class SistemaVentasBackendApplicationTests {
 
 	@Test
 	void contextLoads() {
